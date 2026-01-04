@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, rgb(22, 121, 134) , rgb(100, 100, 200) , rgb(100, 20, 10) );
+    background-attachment: fixed;
+   
+}
+
+
+
+.container {
+    background: white;
+    border: none;
+    border-radius: 10px;
+    width: 400px;
+    height: 340px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 200px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.text {
+    font-size: 20px;
+}
+
+.container h2 {
+    line-height: 50px;
+}
+
+
+
+.range-wrap input {
+    position: absolute;
+    top: 50%;
+    height: 10px;
+    width: 100%;
+    transform: translateY(-50%);
+    background: transparent;
+    pointer-events: none;
+    -webkit-appearance: none;
+}
+
+.range-wrap input::-webkit-slider-runnable-track {
+    background: transparent;
+}
+
+.range-wrap input::-moz-range-track {
+    background: transparent;
+}
+
+.range-wrap input::-webkit-slider-thumb {
+    pointer-events: all;            
+    height: 17px;
+    width: 17px;
+    border-radius: 50%;
+    background: rgb(40, 80, 150);
+    -webkit-appearance: none;
+  }
+
+  .range-wrap {
+    /* margin-top: 120px; */
+    position: relative;
+    height: 10px;
+    background: #ccc;
+    border-radius: 5px;
+    overflow: visible; /* показываем бегунки за пределами трека */
+  }
+  
+.output {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.output span {
+    font-size: 20px;
+}
+
+.input-range {
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+.min-div, .max-div {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.min-div p, .max-div p {
+    font-size: 20px;
+    color: rgb(53, 54, 57, 0.5);
+}
+
+.min-div input, .max-div input {
+    height: 35px;
+    background-color: rgb(53, 54, 57, 0.3);
+    border: none;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 15px;
+    
+}

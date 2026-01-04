@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PriceRangeSlider</title>
+    <link href="css.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h2>Price Range</h2>
+        <p class="text">Use slider or enter min and max price</p>
+        <div class="output">
+            <span id="minVal"></span>&nbsp; - &nbsp; <span id="maxVal"></span>
+        </div>
+        <div class="input-range">
+            <div class="min-div">
+                <p>Minimum Price:</p>
+                <input type="text" value="900" class="min-price">
+            </div>
+            <div class="max-div">
+                <p>Maximum Price:</p>
+                <input type="text" value="1000" class="max-price">
+            </div>
+        </div>
+        <div class="range-wrap">
+            <input type="range" class="range-min" min="0" max="10000" step="100" value="900">
+            <input type="range" class="range-max" min="0" max="10000" step="100" value="1000">
+        </div>
+       
+    </div>
+    <script defer src="index.js"></script>
+</body>
+</html>
